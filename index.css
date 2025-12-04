@@ -1,0 +1,39 @@
+.main-heading {
+  color: black;
+  text-align: center;
+  padding: 10px;
+  font-family: 'roboto';
+}
+
+.blue {
+  background-color: #0b69ff;
+  color: white;
+  padding: 10px;
+  margin: 5px;
+}
+
+.green {
+  background-color: green;
+  color: white;
+  padding: 10px;
+  margin: 5px;
+}
+
+.yellow {
+  background-color: yellow;
+  color: white;
+  padding: 10px;
+  margin: 5px;
+}
+
+.red {
+  background-color: red;
+  color: white;
+  padding: 10px;
+  margin: 5px;
+}
+
+.container {
+  display: d-flex;
+  flex-direction: row;
+}
